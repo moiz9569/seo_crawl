@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+beautifulsoup4
+requests
+textstat
+language-tool-python
+fuzzywuzzy
+python-Levenshtein
+aiohttp
+nest_asyncio
+pyppeteer
+reportlab
